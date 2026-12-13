@@ -1,70 +1,144 @@
+
 *{
-    margin:0;          /*Strips away the browser's messy default spacing*/
+    margin:0;          
     padding:0;
-    box-sizing:border-box; /*Fixes layout math. Adding padding or borders will shrink the space inside the element instead of accidentally making the whole box bigger.*/
+    box-sizing:border-box; 
     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
+
 body{
-    min-height:100vh; /* "vh" as Viewport Height (essentially, percentage of the screen height).100vh means exactly 100% of the visible screen height.
-                        This tells the browser: "Even if my login box is small, make the background stretch to fill at least 100% of the user's total screen height." */
+    min-height:100vh; 
     display:flex;
     justify-content:center;
     align-items:center;
-    background:linear-gradient(135deg , #291c8e 0%, #a01489 100%); /*135deg angle makes the color shift diagonally*/
+    background:linear-gradient(135deg , #291c8e 0%, #a01489 100%);
     position: relative;
-    overflow: hidden; /*This hides the browser's scrollbars. Because we are making a fixed login screen */
-} 
+    overflow: hidden;
+}
+
 .wrapper{
-    border:1px solid rgb(4, 83, 51);
-    box-shadow: 0 0 20px black;
-    border-radius:4px;
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    border-radius:15px;
     text-align:center;
-    padding:20px;
-    background-color: rgb(79, 204, 163);
+    padding:35px 30px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
     width:100%;
     max-width:380px;
-    overflow:hidden; /*Agar box ke andar ka koi element box se bahar nikalne ki koshish karega, toh yeh use clip dega */
+    overflow:hidden;
 }
+
 form h3{
-    letter-spacing: 3px;
-    font-weight:700; /*bold*/
+    letter-spacing:3px;
+    font-weight:700;
+    color:white;
+    font-size:24px;
+    margin-bottom:10px;
 }
+
 form{
     display:flex;
     flex-direction:column;
     gap:20px;
 }
-.loginbtn{
-    padding:6px;
-    background-color: rgb(231, 232, 234);
-    opacity:0.5;
 
+.loginbtn{
+    padding:12px;
+    background-color:white;
+    color:#291c8e;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.3s ease;
 }
+
 .loginbtn:hover{
-    opacity:1;
+    background-color:#e0d7ff;
+    transform:translateY(-2px);
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
 }
+
 .registerbtn{
-    padding:6px;
-    background-color: rgb(11, 122, 82);
+    padding:12px;
+    background-color:#291c8e;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
 }
+
+.registerbtn:hover{
+    background-color:#1c126b;
+    transform:translateY(-2px);
+}
+
 .input-field{
-    border:1px solid rgb(13, 145, 26);
-    border-radius:4px;
-    padding: 12px;
+    border:1px solid rgba(255,255,255,0.5);
+    border-radius:8px;
+    padding:12px;
+    display:flex;
+    align-items:center;
+    background:rgba(255,255,255,0.1);
+    transition:0.3s ease;
 }
+
+.input-field:focus-within{
+    border-color:white;
+    box-shadow:0 0 8px rgba(255,255,255,0.3);
+}
+
 .input-field input{
-    background:none;   /*remove default background color*/
-    outline:none; /*remove default outline that appears on clicking by default*/
-    border:none ; /*remove default border*/
-    color:white; /*type color is white*/
-    width:80% ; /*typing area width*/
+    background:none;
+    outline:none;
+    border:none;
+    color:white;
+    width:100%;
+    font-size:14px;
 }
+
+.input-field input::placeholder{
+    color:rgba(255,255,255,0.75);
+}
+
 .input-field .icon{
-    color:#8b8899;
-    margin-right:8px;
-    font-size:0.9rem;
+    color:white;
+    margin-right:10px;
+    font-size:1rem;
 }
+
+form p{
+    color:white;
+    font-size:14px;
+}
+
 a{
     text-decoration:none;
-    color:rgb(102, 15, 95);
+    color:#ffe082;
+    font-weight:600;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+hr{
+    border:0;
+    border-top:1px solid rgba(255,255,255,0.4);
+}
+
+@media(max-width:480px){
+    .wrapper{
+        max-width:340px;
+        padding:25px 20px;
+    }
+
+    form h3{
+        font-size:21px;
+    }
 }
