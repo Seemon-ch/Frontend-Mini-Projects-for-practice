@@ -18,11 +18,11 @@ A simple and interactive **Profile Card Generator** built using HTML, CSS, and J
 - JavaScript
 
 ## 📸 Preview
-- ENTER INFORMATION
-<img width="821" height="580" alt="Screenshot 2026-12-13 174104" src="https://github.com/user-attachments/assets/b17905c5-705d-4ff5-9da0-deec42cc32e5" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b17905c5-705d-4ff5-9da0-deec42cc32e5" width="400" height="280" alt="Profile Card Generator - Enter Information">
 
-- GET CARDS GENERATED
-<img width="450" height="697" alt="Screenshot 2026-12-13 174326" src="https://github.com/user-attachments/assets/ada0805c-4469-406b-b897-2bfb124ef996" />
+  <img src="https://github.com/user-attachments/assets/ada0805c-4469-406b-b897-2bfb124ef996" width="250" height="380" alt="Profile Card Generator - Generated Cards">
+</p>
 
 ## 🎯 Purpose
 
